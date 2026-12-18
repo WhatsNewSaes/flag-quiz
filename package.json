@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "predev": "tsx scripts/split-country-data.ts",
-    "dev": "vite",
+    "dev": "vite --host 127.0.0.1",
     "prebuild": "tsx scripts/split-country-data.ts",
     "build": "tsc && vite build && tsx scripts/generate-seo-pages.ts",
     "typecheck": "tsc",
@@ -18,7 +18,7 @@
     "split-data": "tsx scripts/split-country-data.ts",
     "sync-data": "tsx scripts/fetch-country-data.ts",
     "sync-flags": "tsx scripts/fetch-flag-images.ts",
-    "preview": "vite preview",
+    "preview": "vite preview --host 127.0.0.1",
     "cap:sync": "npx cap sync",
     "cap:build": "npm run build && npx cap sync",
     "mobile:audit": "tsx scripts/mobile-launch-audit.ts",
@@ -84,6 +84,6 @@
     "tailwindcss": "^3.4.14",
     "tsx": "^4.21.0",
     "typescript": "^5.6.3",
-    "vite": "^8.0.16"
+    "vite": "^8.1.7"
   }
 }
